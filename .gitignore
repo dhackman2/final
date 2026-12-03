@@ -1,0 +1,189 @@
+
+# ==============================
+# Operating System Files
+# ==============================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.VolumeIcon.icns
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+
+
+# ==============================
+# Python
+# ==============================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+.python-version
+
+# Python packaging and builds
+build/
+dist/
+.eggs/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+wheels/
+
+# Python testing and coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+nosetests.xml
+*.cover
+.hypothesis/
+
+# Python tools
+.mypy_cache/
+.dmypy.json
+.pyre/
+.ruff_cache/
+.pytype/
+
+
+# ==============================
+# R
+# ==============================
+
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Ruserdata
+
+# R package check/build artifacts
+*.Rcheck/
+*.tar.gz
+.Rbuildignore
+
+# R temporary files
+*.Rout
+*.Rout.save
+*.rds.tmp
+*.rda.tmp
+
+
+# ==============================
+# Quarto
+# ==============================
+
+.quarto/
+_freeze/
+_site_libs/
+*_files/
+*.utf8.md
+*.knit.md
+
+# Quarto execution artifacts
+*.ipynb_checkpoints/
+
+
+# ==============================
+# Jupyter Notebooks
+# ==============================
+
+.ipynb_checkpoints/
+.profile/
+.jupyter/
+jupyter_cache/
+.jupyter_cache/
+
+# Notebook checkpoints
+**/.ipynb_checkpoints/
+
+
+# ==============================
+# IDEs and Editors
+# ==============================
+
+# RStudio
+.Rproj.user/
+*.Rproj
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml/
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+*.un~
+Session.vim
+
+# Emacs
+*~
+\#*\#
+
+# Spyder
+.spyproject/
+.spyderproject
+
+
+# ==============================
+# Temporary and Log Files
+# ==============================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.log
+*.old
+*.orig
+*.cache
+
+# OS and application temporary files
+*.pid
+*.seed
+
+
+# ==============================
+# Project-Specific Outputs
+# ==============================
+
+# Rendered Quarto website
+# Uncomment if you do NOT want to track rendered website output
+# _site/
+
+# Generated documents
+# Uncomment if you do NOT want to track these files
+# *.html
+# *.pdf
+# *.docx
