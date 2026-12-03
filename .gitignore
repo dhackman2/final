@@ -187,3 +187,6 @@ Session.vim
 # *.html
 # *.pdf
 # *.docx
+
+/.quarto/
+**/*.quarto_ipynb
